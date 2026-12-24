@@ -15,4 +15,4 @@ Le fichier `Analyse_risques_Assurance-Xpert_360.xlsx` contient 11 feuilles : Syn
 
 ## Auteure
 
-Imane Habbani (ID : 119018)
+Imane Habbani
